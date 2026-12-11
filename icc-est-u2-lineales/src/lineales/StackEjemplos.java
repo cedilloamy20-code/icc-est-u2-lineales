@@ -1,7 +1,6 @@
 package lineales;
 
 import java.util.Stack;
-
 import modelo.Persona;
 
 public class StackEjemplos {
@@ -9,11 +8,13 @@ public class StackEjemplos {
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
-        runEjemplo4();
+        System.out.println(runEjemplo4());
+
     }
 
-    private boolean runEjemplo4(String c) {
+    private boolean runEjemplo4() {
         System.out.println("\nE4 -> Validador ");
+        String c ="(()[]";
         // (a+b) -> TRUE
         // (a+b} -> FALSE
         // [a+b) -> FALSE
