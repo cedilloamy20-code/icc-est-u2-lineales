@@ -6,7 +6,8 @@
 ## Descripción
 
 Proyecto de implementación de estructuras de datos lineales en Java.
-Organiza ejemplos y demostraciones guiadas de pilas (stacks).
+Organiza ejemplos, demostraciones guiadas y ejercicios prácticos de
+pilas (stacks).
 
 ## Organización del proyecto
 
@@ -17,11 +18,14 @@ src/
 │   └── Persona.java
 └── stacks/
     ├── StacksEjemplos.java
-    └── demos/
-        ├── StacksDemos.java
-        ├── StackDemo1.java
-        ├── StackDemo2.java
-        └── StackDemo3.java
+    ├── demos/
+    │   ├── StacksDemos.java
+    │   ├── StackDemo1.java
+    │   ├── StackDemo2.java
+    │   └── StackDemo3.java
+    └── exercises/
+        ├── StacksEjercicios.java
+        └── StackEjercicio1.java
 ```
 
 ## Componentes
@@ -32,17 +36,19 @@ src/
 | `modelo/` | Modelos de datos compartidos. |
 | `stacks/` | Implementaciones y aplicaciones de pilas. |
 | `demos/` | Demostraciones guiadas del material teórico. |
-| `StacksEjemplos.java` | Ejemplos desarrollados en clase. |
-| `StacksDemos.java` | Coordinación de las demostraciones. |
+| `exercises/` | Soluciones de ejercicios prácticos. |
+| `*Ejemplos.java` | Ejemplos desarrollados en clase. |
+| `*Demos.java` | Coordinación de las demostraciones. |
+| `*Ejercicios.java` | Coordinación de los ejercicios. |
 
 ## Ejecución
 
 `App.java` constituye el único punto de entrada del proyecto.
 
-Las clases coordinadoras ejecutan los ejemplos y demostraciones
-correspondientes a cada estructura de datos.
+Las clases coordinadoras ejecutan los ejemplos, demostraciones
+y ejercicios correspondientes a cada estructura de datos.
 
-Cada demostración se implementa en un archivo
+Cada demostración y ejercicio se implementa en un archivo
 independiente, sin definir métodos `main` adicionales.
 
 ## Modelos compartidos
