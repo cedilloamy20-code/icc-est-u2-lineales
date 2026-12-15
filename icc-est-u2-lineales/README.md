@@ -1,18 +1,59 @@
-## Getting Started
+# Estructuras de datos lineales
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**Proyecto:** `icc-est-u2-lineales`  
+**Integrante:** Amy de los Ángeles Cedillo Herrera
 
-## Folder Structure
+## Descripción
 
-The workspace contains two folders by default, where:
+Proyecto de implementación de estructuras de datos lineales en Java.
+Organiza ejemplos y demostraciones guiadas de pilas (stacks).
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Organización del proyecto
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+```text
+src/
+├── App.java
+├── modelo/
+│   └── Persona.java
+└── stacks/
+    ├── StacksEjemplos.java
+    └── demos/
+        ├── StacksDemos.java
+        ├── StackDemo1.java
+        ├── StackDemo2.java
+        └── StackDemo3.java
+```
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Componentes
 
-## Dependency Management
+| Componente | Responsabilidad |
+|---|---|
+| `App.java` | Punto de entrada del proyecto. |
+| `modelo/` | Modelos de datos compartidos. |
+| `stacks/` | Implementaciones y aplicaciones de pilas. |
+| `demos/` | Demostraciones guiadas del material teórico. |
+| `StacksEjemplos.java` | Ejemplos desarrollados en clase. |
+| `StacksDemos.java` | Coordinación de las demostraciones. |
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Ejecución
+
+`App.java` constituye el único punto de entrada del proyecto.
+
+Las clases coordinadoras ejecutan los ejemplos y demostraciones
+correspondientes a cada estructura de datos.
+
+Cada demostración se implementa en un archivo
+independiente, sin definir métodos `main` adicionales.
+
+## Modelos compartidos
+
+El paquete `modelo` contiene las clases reutilizables por las
+diferentes estructuras de datos.
+
+```java
+public record Persona(int id, String name, int age) {}
+```
+
+## Material de referencia
+
+- [Pilas en Java](https://pablot18.github.io/icc-mat-estructura_datos/03-data-structures/3.1.1-stacks/java/index.html)
