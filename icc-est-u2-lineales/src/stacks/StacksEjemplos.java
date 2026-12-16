@@ -4,6 +4,7 @@ import modelo.Persona;
 
 public class StacksEjemplos {
     public StacksEjemplos(){
+        System.out.println("-----EJEMPLOS DE PILAS-----");
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
